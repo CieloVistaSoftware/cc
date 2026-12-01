@@ -21,7 +21,7 @@
     "karma-coverage-istanbul-reporter": "^2.1.1",
     "karma-jasmine": "~2.0.1",
     "karma-jasmine-html-reporter": "^1.5.4",
-    "ng-packagr": "^5.7.1",
+    "ng-packagr": "^22.3.0",
     "protractor": "^5.4.4",
     "@fortawesome/angular-fontawesome": "^0.4.0",
     "@fortawesome/fontawesome-free": "^5.12.0",
@@ -46,7 +46,7 @@
     "@microsoft/signalr": "^3.1.5",
     "@testing-library/angular": "^8.2.0",
     "eslint": "^7.3.1",
-    "npm": "^6.14.5",
+    "npm": "^12.2.3",
     "tslint": "^6.1.2",
     "zone.js": "^0.9.1"
   },
